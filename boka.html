@@ -1,0 +1,148 @@
+<!--På denna sida har vi bokningsformuläret-->
+<!DOCTYPE html> <!--Samma taggar som på startsidan används för att öppna koden-->
+<html lang="sv">
+
+<head>
+  <!-- UTF-8 gör att svenska tecken visas korrekt då å, ä och ö -->
+    <meta charset="UTF-8">
+    <!-- Anpassar sidan till olika skärmstorlekar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bestämmer sidans titlel som visas i webbfliken -->
+    <title>Boka</title>
+<!-- Kopplar till bokningssidan till vår gemensamma CSS-fil -->
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <header>
+      <a href="index.html" class="logo">
+            <img src="Bilder/logo.png" alt="Företagets logotyp">
+      </a>
+          <nav> <!-- Navigeringsmeny med länkar till hemsidans olika sidor -->
+            <!-- ul skapar en punktlista och li är varje objekt i punktlistan-->
+            <!-- a skapar en klickbar länk och href är vilken sida länken leder till-->
+            <ul>
+              <li><a href="index.html">Hem</a></li>
+              <li><a href="omoss.html">Om oss</a></li>
+              <li><a href="tjanster.html">Våra tjänster</a></li>
+              <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>   
+          </nav>
+    </header>
+
+<!-- Main är sidans huvudsakliga innehåll -->
+<main>
+
+    <!-- Hero-sektion med skogsbild -->
+    <section class="hero mitten">
+        <h1>Boka tid här</h1>
+    </section>
+
+    <!-- Section delar upp innehållet och id används för att känna igen sektionen i css -->
+    <div id="boka">
+  <p>Vi ser till att all trädvård sker på ett säkert och professionellt sätt. Fyll i formuläret så kontaktar vi dig och kommer överens om en tid.</p>
+  
+<!-- Form skapar ett formulär och action anger var informationen skickas. POST skickar informationen till servern -->
+
+  <form action="https://trädexperten.se/boka/" method="POST">
+    
+  <!-- (*) till varje required fält -->
+
+   <!-- Label beskriver skrivfältet och for kopplar texten till fältets id -->
+   <!-- Input skapar ett skrivfält och type text tillåter vanlig text och required gör fältet obligatorsikt -->
+    <p>
+      <label for="name">* Namn / <span lang="sv">Name</span>:</label><br>
+      <input type="text" id="name" name="name" required>
+    </p>
+
+   <!-- Type email skapar ett fält som kontrollerar att e-posten har ett giltigt format -->
+    <p>
+      <label for="email">* E-post / <span lang="sv">Email</span>:</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+
+   <!-- Type tel används för skriva telfonnummer -->
+    <p>
+      <label for="phone">Telefon / <span lang="sv">Phone</span>:</label><br>
+      <input type="tel" id="phone" name="phone">
+    </p>
+
+    <!-- Type text skapar ett vanligt fält fär man skriva sin adress -->
+    <p>
+      <label for="adress">Adress / <span lang="sv">Adress</span>:</label><br>
+      <input type="text" id="adress" name="adress">
+    </p>
+
+    <!-- Textarea skapar en stort textfällt där användaren kan skriva flera rader -->
+    <p>
+      <label for="message">* Tjänst / <span lang="sv">Message</span>:</label><br>
+      <textarea id="message" name="message" required></textarea>
+    </p>
+
+    <!-- Type file gör det möjligt att bifoga en fil och accept image anger att bildfiler ska väljas -->
+    <p>
+      <label for="picture">Ladda upp bild / <span lang="sv">Upload image</span>:</label><br>
+      <input type="file" id="picture" name="picture" accept="image/*">
+    </p>
+
+    <!-- Button skapar en knapp och type submit skickar fomuläret när knappens trycks -->
+    <p>
+      <button type="submit">Skicka förfrågan / <span lang="sv">Send</span></button>
+    </p>
+
+  </form>
+</div>
+</main>
+
+<!-- Class används för att kunna stillsätta sketionen i CSS -->
+
+<div class="logo-section">
+
+  <!-- Img visar loggan -->
+  <img src="Bilder/logo.png" alt="logo"> <!--Bilden är AI-genererad-->
+  
+</div>
+
+<footer> 
+  <div class="footer-container">
+    
+    <!-- Företag & Adress -->
+    <div class="footer-section">
+      <h2>Trädexperten AB</h2>
+      <address>
+        Exempelgatan 12<br>
+        123 45 Stockholm, Sverige
+      </address>
+    </div>
+
+    <!-- Kontakt (Mobil & Email) -->
+    <div class="footer-section">
+      <h3>Kontakt</h3>
+      <p>Mobil: <a href="tel:+46712345678">071-234 56 78</a></p>
+      <p>E-post: <a href="mailto:tradexpeternab@info.se">tradexpeternab@info.se</a></p>
+    </div>
+
+    <!-- Öppettider -->
+    <div class="footer-section">
+      <h3>Öppettider</h3>
+      <p>Måndag – Fredag: 07:00 – 16:00</p>
+      <p>Lördag – Söndag: Stängt</p>
+    </div>
+
+    <!-- Sociala medier -->
+    <div class="footer-section">
+      <h3>Följ oss</h3>
+      <ul class="social-links">
+        <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Trädexperten AB. Alla rättigheter förbehållna.</p>
+  </div>
+  
+</footer>

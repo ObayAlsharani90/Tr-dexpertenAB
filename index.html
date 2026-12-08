@@ -1,0 +1,158 @@
+<!--Startsidan-->
+<!DOCTYPE html> <!--DOCTYPE är standardläge för HTML-5-->
+<html lang="sv"> <!--För att sidan ska visas på svenska-->
+  <head> <!--Head används för att lägga in information som inte kommer visas på sidan-->
+    <meta charset="UTF-8"> <!--UTF-8 för att kunna använda svenska bokstäver som å,ä,ö-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Anpassar sidan till olika skärmstorlekar -->
+      <title>Trädexperten AB</title> <!--Titeln för hemsidan, visas i webbläsarens flik-->
+    <link rel="stylesheet" href="assets/style.css"> <!--Kopplar till CSS-->
+  </head> <!--Stänger head-->
+
+<body> <!--Body används för att information som kommer visas på hemsidan-->
+    <header> <!--Header används som introduktion till hemsidan, visas högst upp-->
+
+        <a href="index.html" class="logo">
+            <img src="Bilder/logo.png" alt="Företagets logotyp">
+        </a>
+
+        <nav> <!--Navigation så att man kan ta sig mellan de olika sidorna på hemsidan-->
+          <ul> <!--ul används för onumrerad lista-->
+            <!--Skapar en länk till de andra sidorna som vi har--> 
+            <li><a href="omoss.html">Om oss</a></li>
+            <li><a href="tjanster.html">Våra tjänster</a></li>
+            <li><a href="boka.html">Boka tid</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>   
+        </nav> <!--Stänger navigationen-->
+    </header> <!--Stänger header-->
+    
+
+<main>
+
+<section class="hero vanster">
+    <h1>Professionell trädvård</h1>
+
+    <div class="hero-box">
+        <p>Vi ser till att all trädvård sker på ett säkert och professionellt sätt. 
+          <br> Fyll i formuläret så kontaktar vi dig och kommer överens om en tid.</p>
+        <a href="boka.html" class="bokaknapp">Boka tid idag</a>
+    </div>
+</section>
+
+<!-- Våra tjänster-->
+<section id="tjanster"> <!--Kopplar till CSS-->
+  <h2> Våra tjänster</h2>
+    
+  <div class="bilder"> <!--Kopplar till CSS-->
+    <!-- här ska bild galleriet vara!!-->
+
+    <article> <!--Article används för information som kan vara självständig, så för de olika tjänsterna-->
+      <img src="Bilder/tradfallning.jpg" alt="trädfällning"> <!--Bilden är AI-genererad-->
+      <h3>Trädfällning</h3>
+      <p>Vi erbjuder en säker och korrekt utförd trädfällning av svåväl små som stora träd.</p>
+    </article>
+
+    <article>
+      <img src="Bilder/sektionsfallning.jpg" alt="Sektionsfällning"> <!--Bilden är AI-genererad-->
+      <h3>Sektionsfällning</h3>
+      <p>En bra lösning för när ett träd står nära byggnader är sektionsfällning.
+      </p>
+    </article>
+    
+    <article>
+      <img src="Bilder/tradbeskarning.jpg" alt="trädbeskärning"> <!--Bilden är AI-genererad-->
+      <h3>Trädbeskärning</h3>
+      <p>Vi ser till att dina träd förblir starka och friska genom professionell trädbeskärning.</p>
+    </article>
+
+    <article>
+      <img src="Bilder/stubbfrasning.jpg" alt="stubbföring"> <!--Bilden är AI-genererad-->
+      <h3>Stubbföring</h3>
+      <p>Har du stubbar i trädgården som du vill få bort?</p>
+    </article>
+
+    <article>
+      <img src="Bilder/tradbesiktning.jpg" alt="trädbesiktning"> <!--Bilden är AI-genererad-->
+      <h3>Trädbesiktning</h3>
+      <p>Ifall du vill veta om ett träd är friskt eller utgör en säkerhetsrisk.</p>
+    </article>
+
+    <article>
+      <h3>Hela vårt utbud</h3>
+      <p>Vill du se allt vi erbjuder inom trädvård och bortforsling?</p>
+      <a href="tjanster.html" class="bokaknapp">Läs mer</a> <!--Länkar till våra tjänster-->
+    </article>
+
+  </div>
+</section>
+
+<section id="omoss"> <!--Länkar till CSS-->
+  <h2>Vilka är vi?</h2> 
+    <p><b>Trädexperten AB</b> är ett familjeägt företag som sedan 2005 har varit verksamma inom trädfällning 
+        och trädvård i hela Stockholmsområdet och erbjuder ett brett utbud av tjänster inom trädvård.<br>
+        <br>Våra huvudsakliga arbetsområden omfattar trädfällning, sektionsfällning, stubbfräsning, 
+        trädbesiktning, trädbeskärning samt arbete på hög höjd.<br>
+        <br>Vi erbjuder även undanröjning, kapning 
+        och bortforsling av virke, grenar och annat trädavfall.
+        Vi önskar att det framgår att vi värdesätter byggandet av starka relationer mellan våra kunder och 
+        oss</p>
+</section>
+
+<div class="logo-section">
+
+  <img src="Bilder/logo.png" alt="logo"> <!--Bilden är AI-genererad-->
+  
+</div>
+
+    
+</main> <!--Det huvudsakliga innehållet är slut så main stängs-->
+
+
+<footer> <!--Footer är för all information som kommer visas längst ner på sidan-->
+  <div class="footer-container"> <!--Kopplar till CSS-->
+    
+    <!-- Företag & Adress -->
+    <div class="footer-section">
+      <h3>Trädexperten AB</h3>
+      <address>
+        Exempelgatan 12<br>
+        123 45 Stockholm, Sverige
+      </address>
+    </div>
+
+    <!-- Kontakt (Mobil & Email) -->
+    <div class="footer-section">
+      <h3>Kontakt</h3>
+      <p>Mobil: <a href="tel:+46712345678">071-234 56 78</a></p>
+      <p>E-post: <a href="mailto:tradexpeternab@info.se">tradexpeternab@info.se</a></p>
+    </div>
+
+    <!-- Öppettider -->
+    <div class="footer-section">
+      <h3>Öppettider</h3>
+      <p>Måndag – Fredag: 07:00 – 16:00</p>
+      <p>Lördag – Söndag: Stängt</p>
+    </div>
+
+    <!-- Sociala medier -->
+    <div class="footer-section">
+      <h3>Följ oss</h3>
+      <ul class="social-links"> <!-- Onumrerad lista för "sociala medier" -->
+        <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Trädexperten AB. Alla rättigheter förbehållna.</p>
+  </div>
+  
+</footer> <!--Stänger footer-->
+
+</body> <!--Stänger body-->
+
+
+</html> <!--Stänger hela koden -->
